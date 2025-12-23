@@ -1,0 +1,14 @@
+D:\visual studio 2026\storage\UniversitySchedule\UniversitySchedule\obj\Debug\net10.0\UniversitySchedule.GeneratedMSBuildEditorConfig.editorconfig
+D:\visual studio 2026\storage\UniversitySchedule\UniversitySchedule\obj\Debug\net10.0\UniversitySchedule.AssemblyInfoInputs.cache
+D:\visual studio 2026\storage\UniversitySchedule\UniversitySchedule\obj\Debug\net10.0\UniversitySchedule.AssemblyInfo.cs
+D:\visual studio 2026\storage\UniversitySchedule\UniversitySchedule\obj\Debug\net10.0\UniversitySchedule.csproj.CoreCompileInputs.cache
+D:\visual studio 2026\storage\UniversitySchedule\UniversitySchedule\bin\Debug\net10.0\UniversitySchedule.exe
+D:\visual studio 2026\storage\UniversitySchedule\UniversitySchedule\bin\Debug\net10.0\UniversitySchedule.deps.json
+D:\visual studio 2026\storage\UniversitySchedule\UniversitySchedule\bin\Debug\net10.0\UniversitySchedule.runtimeconfig.json
+D:\visual studio 2026\storage\UniversitySchedule\UniversitySchedule\bin\Debug\net10.0\UniversitySchedule.dll
+D:\visual studio 2026\storage\UniversitySchedule\UniversitySchedule\bin\Debug\net10.0\UniversitySchedule.pdb
+D:\visual studio 2026\storage\UniversitySchedule\UniversitySchedule\obj\Debug\net10.0\UniversitySchedule.dll
+D:\visual studio 2026\storage\UniversitySchedule\UniversitySchedule\obj\Debug\net10.0\refint\UniversitySchedule.dll
+D:\visual studio 2026\storage\UniversitySchedule\UniversitySchedule\obj\Debug\net10.0\UniversitySchedule.pdb
+D:\visual studio 2026\storage\UniversitySchedule\UniversitySchedule\obj\Debug\net10.0\UniversitySchedule.genruntimeconfig.cache
+D:\visual studio 2026\storage\UniversitySchedule\UniversitySchedule\obj\Debug\net10.0\ref\UniversitySchedule.dll
