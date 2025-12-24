@@ -66,7 +66,7 @@ var classes = new Dictionary<string, ClassSession>
 
 static void ShowTeacher(Teacher t, Dictionary<string, Student> students)
 {
-    Console.WriteLine($"Teacher : {t.FirstName} {t.LastName} ({t.Code.Value})");
+    Console.WriteLine($"Teacher : {t.FirstName} {t.LastName}  ");
 
     foreach (var course in t.TeachingCourses)
     {
@@ -85,7 +85,7 @@ static void ShowTeacher(Teacher t, Dictionary<string, Student> students)
         }
 
         foreach (var st in enrolled)
-            Console.WriteLine($"  • student : {st.FirstName} {st.LastName} ({st.Code.Value})");
+            Console.WriteLine($"  • student : {st.FirstName} {st.LastName} ");
     }
 }
 
@@ -93,7 +93,7 @@ static void ShowClass(ClassSession cls, Dictionary<(string studentCode, string c
 {
     Console.WriteLine($"class: {cls.ClassName} ({cls.Code.Value})");
     Console.WriteLine($"day: {cls.Day} | time: {cls.Time}");
-    Console.WriteLine($"teacher: {cls.Teacher.FirstName} {cls.Teacher.LastName} ({cls.Teacher.Code.Value})");
+    Console.WriteLine($"teacher: {cls.Teacher.FirstName} {cls.Teacher.LastName} ");
     Console.WriteLine($"lesson: {cls.Course.Name} [{cls.Course.CourseId}]");
 
     Console.WriteLine(" present students :");
@@ -101,7 +101,7 @@ static void ShowClass(ClassSession cls, Dictionary<(string studentCode, string c
         Console.WriteLine("- no student found )");
     else
         foreach (var st in cls.Students)
-            Console.WriteLine($"- {st.FirstName} {st.LastName} ({st.Code.Value})");
+            Console.WriteLine($"- {st.FirstName} {st.LastName} ");
 
     var avg = cls.GetClassAverage(gradeLookup);
     Console.WriteLine($" class average : {(avg.HasValue ? avg.Value.ToString("0.00") : "unknown")}");
@@ -129,7 +129,7 @@ static void FillGradeLookup(Dictionary<(string studentCode, string courseId), do
 
 static void ShowStudent(Student s)
 {
-    Console.WriteLine($"student: {s.FirstName} {s.LastName} ({s.Code.Value})");
+    Console.WriteLine($"student: {s.FirstName} {s.LastName} ");
     for (int i = 0; i < s.Courses.Count; i++)
     {
         Console.WriteLine($"- lesson: {s.Courses[i].Name} | teacher: {s.Instructors[i]} | grade: {s.Grades[i]}");
@@ -137,4 +137,5 @@ static void ShowStudent(Student s)
     var gpa = s.GetGPA();
     Console.WriteLine($"student average : {(gpa.HasValue ? gpa.Value.ToString("0.00") : "unknown")}");
 } 
+
         
